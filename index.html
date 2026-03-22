@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>МедМебель — Производство медицинской мебели по ГОСТ</title>
+<meta name="description" content="Производство медицинской мебели для бюджетных учреждений. Более 1270 наименований. Сертификация ГОСТ. Работаем по 44-ФЗ и 223-ФЗ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --b50:#f0f7ff;--b100:#dbeafe;--b200:#bfdbfe;--b300:#93c5fd;
+  --b400:#3b82f6;--b500:#1d4ed8;--b600:#1e40af;--b700:#1e3a8a;
+  --g50:#f0fdf4;--g400:#22c55e;--g500:#16a34a;
+  --dark:#0f172a;--mid:#475569;--muted:#94a3b8;--light:#f8fafc;
+  --white:#ffffff;--border:#e2e8f0;
+  --r-sm:8px;--r-md:16px;--r-lg:24px;--r-xl:32px;--r-full:999px;
+  --s-sm:0 1px 8px rgba(15,23,42,.06);
+  --s-md:0 4px 24px rgba(15,23,42,.1);
+  --s-lg:0 12px 48px rgba(15,23,42,.15);
+  --s-blue:0 8px 32px rgba(29,78,216,.25);
+  --fd:'Crimson Pro',Georgia,serif;
+  --fb:'Manrope',sans-serif;
+  --ease:cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--white);color:var(--dark);overflow-x:hidden;line-height:1.6}
+h1,h2,h3{font-family:var(--fb);font-weight:700;line-height:1.15}
+h1{font-size:clamp(2rem,4.5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3vw,2.4rem)}
+h3{font-size:1.2rem}
+p{color:var(--mid);font-size:15px;line-height:1.7}
+a{text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+.section{padding:88px 0}
+.sl{background:var(--light)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--fb);font-weight:600;font-size:14px;cursor:pointer;border:none;transition:all .25s var(--ease);white-space:nowrap;border-radius:var(--r-md)}
+.bp{background:var(--b500);color:#fff;padding:16px 32px;box-shadow:var(--s-blue)}
+.bp:hover{background:var(--b600);transform:translateY(-2px);box-shadow:0 12px 40px rgba(29,78,216,.35)}
+.bs{background:#fff;color:var(--b500);padding:15px 28px;border:2px solid var(--b200)}
+.bs:hover{border-color:var(--b400);background:var(--b50);transform:translateY(-2px)}
+.bg{background:transparent;color:var(--b500);padding:12px 22px;border:1.5px solid var(--border);font-size:13px;border-radius:var(--r-md)}
+.bg:hover{border-color:var(--b400);background:var(--b50)}
+.bw{background:#fff;color:var(--b600);padding:16px 32px;border-radius:var(--r-md);box-shadow:var(--s-md);font-size:15px}
+.bw:hover{transform:translateY(-2px);box-shadow:var(--s-lg)}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto;z-index:100;padding:0;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);box-shadow:var(--s-sm)}
+.ni{max-width:1100px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:36px;height:36px;background:var(--b500);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-text{font-size:1.1rem;font-weight:800;color:var(--dark);letter-spacing:-.02em}
+.logo-text span{color:var(--b500)}
+.nl{display:flex;gap:24px;list-style:none}
+.nl a{font-size:13px;font-weight:500;color:var(--mid);transition:color .2s}
+.nl a:hover{color:var(--b500)}
+.nav-phone{font-size:14px;font-weight:700;color:var(--dark)}
+@media(max-width:860px){.nl{display:none}.nav-phone{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding-top:68px;position:relative;overflow:hidden;background:var(--white)}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(59,130,246,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.04) 1px,transparent 1px);background-size:48px 48px}
+.hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.12) 0%,transparent 70%);top:-100px;right:-100px}
+.hero-left{position:relative;z-index:2;padding:80px 48px 80px calc((100vw - 1100px)/2 + 24px)}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--b50);border:1px solid var(--b200);border-radius:var(--r-full);padding:6px 16px;margin-bottom:28px}
+.hero-tag-dot{width:7px;height:7px;border-radius:50%;background:var(--g400)}
+.hero-tag-text{font-size:12px;font-weight:600;color:var(--b600);letter-spacing:.04em;text-transform:uppercase}
+.hero h1{margin-bottom:20px;letter-spacing:-.02em}
+.hero h1 span{color:var(--b500)}
+.hero-sub{font-size:17px;color:var(--mid);max-width:480px;margin-bottom:36px;line-height:1.7}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px}
+.hero-badges{display:flex;gap:20px;flex-wrap:wrap}
+.hbadge{display:flex;align-items:center;gap:8px;background:var(--light);border:1px solid var(--border);border-radius:var(--r-md);padding:10px 16px}
+.hbadge-ico{width:32px;height:32px;border-radius:8px;background:var(--b50);display:flex;align-items:center;justify-content:center}
+.hbadge-title{font-size:13px;font-weight:700;color:var(--dark)}
+.hbadge-sub{font-size:11px;color:var(--muted)}
+.hero-right{position:relative;z-index:1;height:100%;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.hero-visual{width:100%;max-width:480px;position:relative}
+.hero-card-main{background:#fff;border-radius:var(--r-xl);padding:32px;box-shadow:var(--s-lg);border:1px solid var(--border)}
+.hero-card-img{width:100%;aspect-ratio:4/3;background:linear-gradient(145deg,var(--b50),var(--b100));border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;margin-bottom:20px;position:relative;overflow:hidden}
+.hero-card-float{position:absolute;background:#fff;border-radius:var(--r-md);padding:12px 16px;box-shadow:var(--s-md);border:1px solid var(--border)}
+.hcf-1{bottom:-16px;left:-16px}
+.hcf-2{top:-16px;right:-16px}
+.hcf-num{font-size:1.4rem;font-weight:800;color:var(--b500);line-height:1}
+.hcf-label{font-size:11px;color:var(--muted);font-weight:500}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-left{padding:100px 24px 48px;text-align:center}
+  .hero-ctas{justify-content:center}
+  .hero-badges{justify-content:center}
+  .hero-right{min-height:auto;padding:0 24px 64px}
+  .section{padding:60px 0}
+}
+
+/* MARQUEE */
+.mbar{background:var(--b700);padding:14px 0;overflow:hidden}
+.mtrack{display:inline-flex;animation:sc 28s linear infinite;white-space:nowrap}
+.mi{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);padding:0 36px;flex-shrink:0}
+.ms{color:rgba(255,255,255,.25)}
+@keyframes sc{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--s-sm)}
+.stat-item{background:#fff;padding:36px 24px;text-align:center}
+.stat-num{font-size:2.8rem;font-weight:800;color:var(--b500);line-height:1;margin-bottom:6px;letter-spacing:-.02em}
+.stat-label{font-size:13px;color:var(--mid);font-weight:500}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* PRODUCTS */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.prod-card{background:#fff;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--s-sm);border:1px solid var(--border);transition:all .3s var(--ease)}
+.prod-card:hover{transform:translateY(-6px);box-shadow:var(--s-md)}
+.prod-img{width:100%;aspect-ratio:4/3;background:linear-gradient(145deg,var(--b50),var(--b100));display:flex;align-items:center;justify-content:center;position:relative}
+.prod-badge{position:absolute;top:12px;left:12px;background:var(--b500);color:#fff;font-size:11px;font-weight:700;padding:4px 12px;border-radius:var(--r-full);letter-spacing:.04em}
+.prod-body{padding:20px}
+.prod-title{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:6px}
+.prod-desc{font-size:13px;color:var(--mid);margin-bottom:16px;line-height:1.6}
+.prod-footer{display:flex;align-items:center;justify-content:space-between}
+.prod-gost{font-size:11px;color:var(--g500);font-weight:600;display:flex;align-items:center;gap:4px}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.why-card{background:#fff;border-radius:var(--r-lg);padding:32px;box-shadow:var(--s-sm);border:1px solid var(--border);transition:all .3s var(--ease)}
+.why-card:hover{transform:translateY(-4px);box-shadow:var(--s-md);border-color:var(--b200)}
+.why-ico{width:52px;height:52px;border-radius:var(--r-md);background:var(--b50);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.why-title{font-size:16px;font-weight:700;color:var(--dark);margin-bottom:8px}
+.why-desc{font-size:13px;color:var(--mid);line-height:1.65}
+
+/* GOST BLOCK */
+.gost-block{background:linear-gradient(135deg,var(--b700) 0%,var(--b600) 100%);border-radius:var(--r-xl);padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.gost-bg{position:absolute;inset:0;pointer-events:none}
+.gost-circle{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.08)}
+.gc1{width:400px;height:400px;top:-100px;right:-100px}
+.gc2{width:600px;height:600px;bottom:-200px;left:-200px}
+.gost-title{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:#fff;margin-bottom:16px;line-height:1.2}
+.gost-sub{color:rgba(255,255,255,.65);font-size:15px;margin-bottom:32px;line-height:1.7}
+.gost-list{display:flex;flex-direction:column;gap:14px}
+.gost-item{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border-radius:var(--r-md);padding:14px 18px;border:1px solid rgba(255,255,255,.1)}
+.gost-check{width:28px;height:28px;border-radius:8px;background:rgba(34,197,94,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.gost-item-text{font-size:14px;color:rgba(255,255,255,.85);font-weight:500}
+@media(max-width:760px){.gost-block{grid-template-columns:1fr;padding:36px 24px;gap:32px}}
+
+/* PROCESS */
+.process-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;position:relative}
+.process-grid::before{content:'';position:absolute;top:36px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--b200),var(--b400),var(--b200));border-radius:2px}
+.proc-item{text-align:center;padding:0 20px;position:relative;z-index:1}
+.proc-num{width:72px;height:72px;border-radius:50%;background:#fff;border:2px solid var(--b300);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.4rem;font-weight:800;color:var(--b500);box-shadow:var(--s-sm)}
+.proc-title{font-size:14px;font-weight:700;color:var(--dark);margin-bottom:6px}
+.proc-desc{font-size:12px;color:var(--mid);line-height:1.6}
+@media(max-width:600px){.process-grid::before{display:none}}
+
+/* FORM */
+.form-section{background:linear-gradient(135deg,var(--dark) 0%,#1e2d4a 100%);position:relative;overflow:hidden}
+.form-bg{position:absolute;inset:0;pointer-events:none}
+.form-dot{position:absolute;border-radius:50%;background:rgba(59,130,246,.15);filter:blur(60px)}
+.fd1{width:400px;height:400px;top:-100px;left:-100px}
+.fd2{width:300px;height:300px;bottom:-80px;right:80px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;position:relative;z-index:1}
+.form-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:#fff;margin-bottom:12px}
+.form-sub{color:rgba(255,255,255,.5);font-size:14px;margin-bottom:36px;line-height:1.7}
+.benefit-list{display:flex;flex-direction:column;gap:14px;margin-top:32px}
+.benefit-item{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.8);font-size:14px;font-weight:500}
+.bico{width:32px;height:32px;border-radius:8px;background:rgba(59,130,246,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.fbox{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.1);border-radius:var(--r-xl);padding:36px}
+.fg{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.fl{font-size:11px;letter-spacing:.1em;color:rgba(255,255,255,.35);text-transform:uppercase;font-weight:600}
+.fi{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.1);border-radius:var(--r-md);padding:13px 16px;color:#fff;font-family:var(--fb);font-size:14px;outline:none;transition:border-color .25s}
+.fi:focus{border-color:var(--b400)}
+.fi::placeholder{color:rgba(255,255,255,.22)}
+select.fi{cursor:pointer}
+select.fi option{background:#1e2d4a;color:#fff}
+.form-note{font-size:12px;color:rgba(255,255,255,.25);text-align:center;margin-top:10px;line-height:1.6}
+@media(max-width:860px){.form-grid{grid-template-columns:1fr;gap:40px}}
+
+/* FAQ */
+.fwrap{max-width:760px;margin:0 auto}
+.fitem{background:#fff;border-radius:var(--r-lg);margin-bottom:10px;overflow:hidden;box-shadow:var(--s-sm);border:1px solid var(--border);transition:box-shadow .3s,border-color .3s}
+.fitem.open{box-shadow:var(--s-md);border-color:var(--b200)}
+.fq{width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 24px;background:none;border:none;cursor:pointer;font-family:var(--fb);font-size:15px;font-weight:600;color:var(--dark);text-align:left;gap:16px;transition:color .2s}
+.fq:hover{color:var(--b500)}
+.farr{width:32px;height:32px;border-radius:50%;background:var(--light);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s}
+.fitem.open .farr{background:var(--b500);transform:rotate(45deg)}
+.farr svg{width:14px;height:14px;transition:stroke .3s}
+.fitem.open .farr svg{stroke:white}
+.fa{max-height:0;overflow:hidden;transition:max-height .35s var(--ease),padding .35s var(--ease);font-size:14px;color:var(--mid);padding:0 24px;line-height:1.75}
+.fitem.open .fa{max-height:220px;padding:0 24px 20px}
+
+/* FOOTER */
+footer{background:#0a0f1e;padding:56px 0 32px}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand .logo-text{font-size:1.2rem;margin-bottom:12px;display:block}
+.footer-brand p{font-size:13px;color:rgba(255,255,255,.35);line-height:1.7;max-width:280px}
+.footer-col h4{font-size:13px;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.footer-col a{display:block;font-size:13px;color:rgba(255,255,255,.35);margin-bottom:8px;transition:color .2s}
+.footer-col a:hover{color:rgba(255,255,255,.8)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.2)}
+@media(max-width:860px){.footer-top{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+
+/* SECTION HEADER */
+.sh{margin-bottom:56px}
+.sh.center{text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--b500);margin-bottom:14px}
+.eyebrow::before{content:'';width:20px;height:2px;background:var(--b400);border-radius:2px}
+
+/* ANIM */
+.fade{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.fade.in{opacity:1;transform:none}
+.fade[data-d="1"].in{transition-delay:.1s}
+.fade[data-d="2"].in{transition-delay:.2s}
+.fade[data-d="3"].in{transition-delay:.3s}
+.fade[data-d="4"].in{transition-delay:.4s}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="ni">
+    <div class="logo">
+      <div class="logo-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <span class="logo-text">МЕД<span>МЕБЕЛЬ</span></span>
+    </div>
+    <ul class="nl">
+      <li><a href="#products">Продукция</a></li>
+      <li><a href="#why">Преимущества</a></li>
+      <li><a href="#process">Как работаем</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <a href="tel:+78001234567" class="nav-phone">8 800 123-45-67</a>
+    <a href="#contact" class="btn bp" style="padding:10px 22px;font-size:13px">Получить КП</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+  </div>
+  <div class="hero-left">
+    <div class="hero-tag fade">
+      <div class="hero-tag-dot"></div>
+      <span class="hero-tag-text">Производитель · Работаем по 44-ФЗ и 223-ФЗ</span>
+    </div>
+    <h1 class="fade" data-d="1">Медицинская мебель<br><span>для бюджетных</span><br>учреждений</h1>
+    <p class="hero-sub fade" data-d="2">Более 1270 наименований. Сертификация ГОСТ. Поставки в больницы, поликлиники, школы и детские сады по всей России.</p>
+    <div class="hero-ctas fade" data-d="3">
+      <a href="#contact" class="btn bp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        Получить коммерческое предложение
+      </a>
+      <a href="#products" class="btn bs">Смотреть каталог</a>
+    </div>
+    <div class="hero-badges fade" data-d="4">
+      <div class="hbadge">
+        <div class="hbadge-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        </div>
+        <div>
+          <div class="hbadge-title">ГОСТ сертификат</div>
+          <div class="hbadge-sub">Вся продукция</div>
+        </div>
+      </div>
+      <div class="hbadge">
+        <div class="hbadge-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <div>
+          <div class="hbadge-title">44-ФЗ / 223-ФЗ</div>
+          <div class="hbadge-sub">Госзакупки</div>
+        </div>
+      </div>
+      <div class="hbadge">
+        <div class="hbadge-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <div class="hbadge-title">Срок от 14 дней</div>
+          <div class="hbadge-sub">Быстрое производство</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-visual fade" data-d="2">
+      <div class="hero-card-main">
+        <div class="hero-card-img">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <!-- Medical table SVG illustration -->
+            <rect x="20" y="50" width="80" height="40" rx="6" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+            <rect x="30" y="42" width="60" height="12" rx="4" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.5"/>
+            <rect x="28" y="90" width="8" height="20" rx="4" fill="#93C5FD"/>
+            <rect x="84" y="90" width="8" height="20" rx="4" fill="#93C5FD"/>
+            <rect x="15" y="30" width="30" height="5" rx="2.5" fill="#3B82F6" opacity=".3"/>
+            <rect x="75" y="30" width="30" height="5" rx="2.5" fill="#3B82F6" opacity=".3"/>
+            <circle cx="60" cy="25" r="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+            <path d="M55 25h10M60 20v10" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="hero-card-float hcf-1">
+            <div class="hcf-num">1270+</div>
+            <div class="hcf-label">Наименований</div>
+          </div>
+          <div class="hero-card-float hcf-2">
+            <div class="hcf-num" style="color:var(--g500)">ГОСТ</div>
+            <div class="hcf-label">Сертифицировано</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div style="flex:1;background:var(--b50);border-radius:var(--r-md);padding:14px;text-align:center">
+            <div style="font-size:1.3rem;font-weight:800;color:var(--b500)">15+</div>
+            <div style="font-size:11px;color:var(--muted);font-weight:500">лет на рынке</div>
+          </div>
+          <div style="flex:1;background:var(--g50);border-radius:var(--r-md);padding:14px;text-align:center">
+            <div style="font-size:1.3rem;font-weight:800;color:var(--g500)">500+</div>
+            <div style="font-size:11px;color:var(--muted);font-weight:500">учреждений</div>
+          </div>
+          <div style="flex:1;background:var(--light);border-radius:var(--r-md);padding:14px;text-align:center">
+            <div style="font-size:1.3rem;font-weight:800;color:var(--dark)">РФ</div>
+            <div style="font-size:11px;color:var(--muted);font-weight:500">Вся Россия</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mbar">
+  <div class="mtrack">
+    <span class="mi">Медицинские столы</span><span class="ms">·</span>
+    <span class="mi">Кровати и каталки</span><span class="ms">·</span>
+    <span class="mi">Медицинские шкафы</span><span class="ms">·</span>
+    <span class="mi">Стулья и кресла</span><span class="ms">·</span>
+    <span class="mi">Игровые модули</span><span class="ms">·</span>
+    <span class="mi">Сертификация ГОСТ</span><span class="ms">·</span>
+    <span class="mi">Работаем по 44-ФЗ</span><span class="ms">·</span>
+    <span class="mi">Госзакупки</span><span class="ms">·</span>
+    <span class="mi">Медицинские столы</span><span class="ms">·</span>
+    <span class="mi">Кровати и каталки</span><span class="ms">·</span>
+    <span class="mi">Медицинские шкафы</span><span class="ms">·</span>
+    <span class="mi">Стулья и кресла</span><span class="ms">·</span>
+    <span class="mi">Игровые модули</span><span class="ms">·</span>
+    <span class="mi">Сертификация ГОСТ</span><span class="ms">·</span>
+    <span class="mi">Работаем по 44-ФЗ</span><span class="ms">·</span>
+    <span class="mi">Госзакупки</span><span class="ms">·</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="section sl">
+  <div class="container">
+    <div class="stats-grid fade">
+      <div class="stat-item">
+        <div class="stat-num">1270+</div>
+        <div class="stat-label">наименований продукции</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">лет на рынке</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">учреждений-клиентов</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">соответствие ГОСТ</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="sh fade">
+      <div class="eyebrow">Каталог продукции</div>
+      <h2>Более 1270 наименований<br>медицинской мебели</h2>
+    </div>
+    <div class="prod-grid">
+      <div class="prod-card fade">
+        <div class="prod-img">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <rect x="10" y="30" width="60" height="28" rx="4" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.5"/>
+            <rect x="18" y="24" width="44" height="10" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.2"/>
+            <rect x="16" y="58" width="6" height="14" rx="3" fill="#93C5FD"/>
+            <rect x="58" y="58" width="6" height="14" rx="3" fill="#93C5FD"/>
+          </svg>
+          <div class="prod-badge">ГОСТ</div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-title">Столы медицинские</div>
+          <p class="prod-desc">Смотровые, процедурные, операционные. Покрытие — медицинская сталь или HPL-пластик.</p>
+          <div class="prod-footer">
+            <div class="prod-gost">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg>
+              Сертифицировано
+            </div>
+            <a href="#contact" class="btn bg" style="padding:8px 16px;font-size:12px">Запросить цену</a>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card fade" data-d="1">
+        <div class="prod-img">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <rect x="8" y="28" width="64" height="24" rx="4" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.5"/>
+            <rect x="8" y="22" width="64" height="10" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.2"/>
+            <rect x="8" y="52" width="64" height="6" rx="2" fill="#93C5FD"/>
+            <rect x="14" y="58" width="5" height="12" rx="2.5" fill="#93C5FD"/>
+            <rect x="61" y="58" width="5" height="12" rx="2.5" fill="#93C5FD"/>
+            <rect x="12" y="16" width="12" height="8" rx="2" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/>
+          </svg>
+          <div class="prod-badge">ГОСТ</div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-title">Кровати медицинские</div>
+          <p class="prod-desc">Функциональные кровати с регулировкой высоты, секционные, для интенсивной терапии.</p>
+          <div class="prod-footer">
+            <div class="prod-gost"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg>Сертифицировано</div>
+            <a href="#contact" class="btn bg" style="padding:8px 16px;font-size:12px">Запросить цену</a>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card fade" data-d="2">
+        <div class="prod-img">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <rect x="15" y="10" width="50" height="60" rx="4" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/>
+            <rect x="20" y="16" width="40" height="8" rx="2" fill="#BFDBFE"/>
+            <rect x="20" y="28" width="40" height="8" rx="2" fill="#BFDBFE"/>
+            <rect x="20" y="40" width="40" height="8" rx="2" fill="#BFDBFE"/>
+            <rect x="20" y="52" width="40" height="8" rx="2" fill="#BFDBFE"/>
+            <rect x="30" y="8" width="20" height="6" rx="2" fill="#93C5FD"/>
+          </svg>
+          <div class="prod-badge">ГОСТ</div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-title">Шкафы и тумбы</div>
+          <p class="prod-desc">Инструментальные, медикаментозные, для хранения документов. Антибактериальное покрытие.</p>
+          <div class="prod-footer">
+            <div class="prod-gost"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg>Сертифицировано</div>
+            <a href="#contact" class="btn bg" style="padding:8px 16px;font-size:12px">Запросить цену</a>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card fade" data-d="3">
+        <div class="prod-img">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <rect x="25" y="20" width="30" height="24" rx="8" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.5"/>
+            <rect x="30" y="44" width="20" height="6" rx="2" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/>
+            <rect x="34" y="50" width="5" height="18" rx="2.5" fill="#93C5FD"/>
+            <rect x="41" y="50" width="5" height="18" rx="2.5" fill="#93C5FD"/>
+          </svg>
+          <div class="prod-badge">ГОСТ</div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-title">Стулья медицинские</div>
+          <p class="prod-desc">Для персонала, пациентов и процедурных кабинетов. Эргономичные, моющиеся материалы.</p>
+          <div class="prod-footer">
+            <div class="prod-gost"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg>Сертифицировано</div>
+            <a href="#contact" class="btn bg" style="padding:8px 16px;font-size:12px">Запросить цену</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="fade">
+      <a href="#contact" class="btn bp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Скачать полный каталог (PDF)
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GOST -->
+<section class="section sl">
+  <div class="container">
+    <div class="gost-block fade">
+      <div class="gost-bg">
+        <div class="gost-circle gc1"></div>
+        <div class="gost-circle gc2"></div>
+      </div>
+      <div style="position:relative;z-index:1">
+        <div class="eyebrow" style="color:rgba(255,255,255,.5)">Соответствие стандартам</div>
+        <div class="gost-title">Работаем строго<br>по требованиям закона</div>
+        <p class="gost-sub">Вся продукция сертифицирована по ГОСТ. Участвуем в государственных закупках по 44-ФЗ и 223-ФЗ. Полный пакет документов для тендера.</p>
+        <a href="#contact" class="btn bw">Получить пакет документов</a>
+      </div>
+      <div class="gost-list" style="position:relative;z-index:1">
+        <div class="gost-item">
+          <div class="gost-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--g400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="gost-item-text">Сертификаты ГОСТ на всю продукцию</div>
+        </div>
+        <div class="gost-item">
+          <div class="gost-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--g400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="gost-item-text">Участие в тендерах по 44-ФЗ и 223-ФЗ</div>
+        </div>
+        <div class="gost-item">
+          <div class="gost-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--g400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="gost-item-text">Декларации соответствия ТР ТС</div>
+        </div>
+        <div class="gost-item">
+          <div class="gost-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--g400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="gost-item-text">Регистрационные удостоверения Росздравнадзора</div>
+        </div>
+        <div class="gost-item">
+          <div class="gost-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--g400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="gost-item-text">Полный пакет для бухгалтерии и казначейства</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="sh center fade">
+      <div class="eyebrow">Преимущества</div>
+      <h2>Почему выбирают нас</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+        <div class="why-title">Собственное производство</div>
+        <p class="why-desc">Изготавливаем мебель на собственных мощностях — полный контроль качества на каждом этапе, без посредников.</p>
+      </div>
+      <div class="why-card fade" data-d="1">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <div class="why-title">Срок изготовления от 14 дней</div>
+        <p class="why-desc">Быстрое производство стандартных позиций. Крупные партии — индивидуальные сроки. Соблюдаем дедлайны по договору.</p>
+      </div>
+      <div class="why-card fade" data-d="2">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="why-title">Гарантия 3 года</div>
+        <p class="why-desc">Даём гарантию 3 года на все изделия. Сервисная служба по всей России. Быстрая замена в случае дефекта.</p>
+      </div>
+      <div class="why-card fade" data-d="3">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <div class="why-title">Цены для бюджетников</div>
+        <p class="why-desc">Специальные условия для государственных учреждений. Отсрочка платежа, поставка под финансирование.</p>
+      </div>
+      <div class="why-card fade" data-d="4">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <div class="why-title">Доставка по всей России</div>
+        <p class="why-desc">Собственный автопарк и партнёрские транспортные компании. Подъём и сборка мебели на объекте.</p>
+      </div>
+      <div class="why-card fade">
+        <div class="why-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--b500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="why-title">Персональный менеджер</div>
+        <p class="why-desc">Каждый клиент получает персонального менеджера. Помогаем с тендерной документацией и техзаданием.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section sl" id="process">
+  <div class="container">
+    <div class="sh center fade">
+      <div class="eyebrow">Как мы работаем</div>
+      <h2>Просто и прозрачно</h2>
+    </div>
+    <div class="process-grid fade">
+      <div class="proc-item">
+        <div class="proc-num">1</div>
+        <div class="proc-title">Заявка</div>
+        <p class="proc-desc">Оставляете заявку на сайте или звоните — менеджер свяжется в течение 15 минут</p>
+      </div>
+      <div class="proc-item">
+        <div class="proc-num">2</div>
+        <div class="proc-title">КП и договор</div>
+        <p class="proc-desc">Готовим коммерческое предложение и договор с учётом 44-ФЗ / 223-ФЗ</p>
+      </div>
+      <div class="proc-item">
+        <div class="proc-num">3</div>
+        <div class="proc-title">Производство</div>
+        <p class="proc-desc">Изготавливаем мебель на собственном производстве от 14 рабочих дней</p>
+      </div>
+      <div class="proc-item">
+        <div class="proc-num">4</div>
+        <div class="proc-title">Доставка</div>
+        <p class="proc-desc">Доставляем, поднимаем на этаж и собираем мебель на вашем объекте</p>
+      </div>
+      <div class="proc-item">
+        <div class="proc-num">5</div>
+        <div class="proc-title">Документы</div>
+        <p class="proc-desc">Передаём полный пакет закрывающих документов — накладные, счета, акты, сертификаты</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section form-section" id="contact">
+  <div class="form-bg"><div class="form-dot fd1"></div><div class="form-dot fd2"></div></div>
+  <div class="container">
+    <div class="form-grid">
+      <div class="fade">
+        <div class="eyebrow" style="color:var(--b300)">Получить предложение</div>
+        <div class="form-title">Рассчитаем стоимость<br>за 1 рабочий день</div>
+        <p class="form-sub">Оставьте заявку — пришлём коммерческое предложение с ценами и сроками. Полный пакет документов для тендера прилагается.</p>
+        <div class="benefit-list">
+          <div class="benefit-item"><div class="bico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--b300)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg></div>Ответ менеджера за 15 минут</div>
+          <div class="benefit-item"><div class="bico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--b300)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg></div>КП с ценами и сроками за 1 день</div>
+          <div class="benefit-item"><div class="bico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--b300)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg></div>Полный пакет тендерной документации</div>
+          <div class="benefit-item"><div class="bico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--b300)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/></svg></div>Помощь с техзаданием для тендера</div>
+        </div>
+        <div style="margin-top:32px;padding:20px;background:rgba(255,255,255,.06);border-radius:var(--r-lg);border:1px solid rgba(255,255,255,.08)">
+          <div style="font-size:13px;color:rgba(255,255,255,.4);margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em;font-weight:600">Телефон</div>
+          <a href="tel:+78001234567" style="font-size:1.4rem;font-weight:800;color:#fff">8 800 123-45-67</a>
+          <div style="font-size:12px;color:rgba(255,255,255,.3);margin-top:4px">Бесплатно по России · Пн–Пт 9:00–18:00</div>
+        </div>
+      </div>
+      <div class="fade" data-d="2">
+        <div class="fbox" id="fw">
+          <div class="fg"><label class="fl">Ваше имя</label><input type="text" class="fi" placeholder="Иван Петров"></div>
+          <div class="fg"><label class="fl">Организация</label><input type="text" class="fi" placeholder="ГБУЗ Городская больница №1"></div>
+          <div class="fg"><label class="fl">Телефон</label><input type="tel" class="fi" placeholder="+7 (___) ___-__-__"></div>
+          <div class="fg"><label class="fl">Email</label><input type="email" class="fi" placeholder="tender@hospital.ru"></div>
+          <div class="fg">
+            <label class="fl">Что нужно?</label>
+            <select class="fi">
+              <option value="">Выберите категорию</option>
+              <option>Столы медицинские</option>
+              <option>Кровати функциональные</option>
+              <option>Шкафы и тумбы</option>
+              <option>Стулья и кресла</option>
+              <option>Мягкие игровые модули</option>
+              <option>Комплектация под тендер</option>
+              <option>Несколько категорий</option>
+            </select>
+          </div>
+          <div class="fg"><label class="fl">Количество / комментарий</label><textarea class="fi" style="min-height:80px" placeholder="Опишите потребность или прикрепите техзадание..."></textarea></div>
+          <button onclick="sf()" class="btn bp" style="width:100%;justify-content:center;padding:16px;font-size:15px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Получить коммерческое предложение
+          </button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных. Ответим в течение 1 рабочего дня.</p>
+        </div>
+        <div id="fok" style="display:none;text-align:center;padding:60px 0">
+          <div style="width:64px;height:64px;border-radius:50%;background:var(--b500);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:var(--s-blue)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div style="font-size:1.6rem;font-weight:800;color:#fff;margin-bottom:8px">Заявка принята!</div>
+          <p style="color:rgba(255,255,255,.4)">Менеджер свяжется с вами в течение 15 минут.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section sl" id="faq">
+  <div class="container">
+    <div class="sh center fade"><div class="eyebrow">FAQ</div><h2>Часто задаваемые вопросы</h2></div>
+    <div class="fwrap fade">
+      <div class="fitem"><button class="fq" onclick="faq(this)">Работаете ли вы по 44-ФЗ и 223-ФЗ?<div class="farr"><svg viewBox="0 0 14 14" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="1" x2="7" y2="13"/><line x1="1" y1="7" x2="13" y2="7"/></svg></div></button><div class="fa">Да, мы активно участвуем в государственных закупках по 44-ФЗ и 223-ФЗ. Предоставляем полный пакет документов: спецификации, сертификаты ГОСТ, декларации соответствия, регистрационные удостоверения Росздравнадзора.</div></div>
+      <div class="fitem"><button class="fq" onclick="faq(this)">Какой минимальный заказ?<div class="farr"><svg viewBox="0 0 14 14" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="1" x2="7" y2="13"/><line x1="1" y1="7" x2="13" y2="7"/></svg></div></button><div class="fa">Минимальный заказ — от 1 единицы. Для крупных партий действуют специальные скидки. Возможна поставка комплектами для оснащения целых отделений или корпусов.</div></div>
+      <div class="fitem"><button class="fq" onclick="faq(this)">Какой срок изготовления и доставки?<div class="farr"><svg viewBox="0 0 14 14" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="1" x2="7" y2="13"/><line x1="1" y1="7" x2="13" y2="7"/></svg></div></button><div class="fa">Стандартные позиции — от 14 рабочих дней. Нестандартные и крупные партии — по договорённости. Доставляем по всей России. Точные сроки указываем в договоре и строго соблюдаем.</div></div>
+      <div class="fitem"><button class="fq" onclick="faq(this)">Есть ли возможность изготовить мебель по нашим размерам?<div class="farr"><svg viewBox="0 0 14 14" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="1" x2="7" y2="13"/><line x1="1" y1="7" x2="13" y2="7"/></svg></div></button><div class="fa">Да, мы производим мебель по индивидуальным размерам и техзаданиям заказчика. Возможна разработка конструкторской документации и изготовление опытного образца перед серийным производством.</div></div>
+      <div class="fitem"><button class="fq" onclick="faq(this)">Какая гарантия на продукцию?<div class="farr"><svg viewBox="0 0 14 14" fill="none" stroke="var(--b500)" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="1" x2="7" y2="13"/><line x1="1" y1="7" x2="13" y2="7"/></svg></div></button><div class="fa">Гарантийный срок — 3 года на все изделия. Сервисная служба работает по всей России. При выявлении производственного дефекта производим замену или ремонт в течение 30 дней.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text" style="color:rgba(255,255,255,.7)">МЕД<span style="color:var(--b400)">МЕБЕЛЬ</span></span>
+        <p>Производство медицинской мебели для бюджетных учреждений. Более 1270 наименований. Сертификация ГОСТ.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Продукция</h4>
+        <a href="#products">Столы медицинские</a>
+        <a href="#products">Кровати</a>
+        <a href="#products">Шкафы и тумбы</a>
+        <a href="#products">Стулья</a>
+        <a href="#products">Игровые модули</a>
+      </div>
+      <div class="footer-col">
+        <h4>Компания</h4>
+        <a href="#why">О производстве</a>
+        <a href="#process">Как работаем</a>
+        <a href="#faq">FAQ</a>
+        <a href="#">Сертификаты</a>
+        <a href="#">Реквизиты</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="tel:+78001234567">8 800 123-45-67</a>
+        <a href="mailto:info@medfurniture.ru">info@medfurniture.ru</a>
+        <a href="#">г. Москва, ул. Примерная, 1</a>
+        <a href="#">Пн–Пт 9:00–18:00</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 МедМебель. Все права защищены.</span>
+      <span class="footer-copy">Политика конфиденциальности · Реквизиты</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function faq(b){const i=b.parentElement;document.querySelectorAll('.fitem.open').forEach(x=>{if(x!==i)x.classList.remove('open')});i.classList.toggle('open')}
+function sf(){const ii=document.querySelectorAll('#fw .fi');let ok=true;ii.forEach(i=>{if(i.tagName!=='TEXTAREA'&&i.tagName!=='SELECT'&&!i.value.trim())ok=false});if(!ok){alert('Пожалуйста, заполните обязательные поля');return}document.getElementById('fw').style.display='none';document.getElementById('fok').style.display='block'}
+const ob=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')})},{threshold:0.1})
+document.querySelectorAll('.fade').forEach(el=>ob.observe(el))
+setTimeout(()=>document.querySelectorAll('.hero .fade').forEach(el=>el.classList.add('in')),80)
+</script>
+</body>
+</html>
